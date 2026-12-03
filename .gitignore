@@ -1,0 +1,15 @@
+# data & trained models (regenerate demo data with utils/make_demo_data.py)
+data/
+models/
+*.keras
+*.pt
+*.h5
+cam*.png
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+.DS_Store

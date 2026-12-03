@@ -1,0 +1,12 @@
+# --- Communs ---
+numpy
+pillow
+scikit-learn
+matplotlib
+
+# --- Version Keras (Keras 3 est inclus dans TensorFlow >= 2.16) ---
+tensorflow>=2.16
+
+# --- Version PyTorch ---
+torch>=2.2
+torchvision>=0.17
